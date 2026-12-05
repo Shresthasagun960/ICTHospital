@@ -1,0 +1,345 @@
+
+Deprecated: Tests\Feature\InvoiceTest::raise(): Implicitly marking parameter $items as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\InvoiceTest.php on line 49
+
+Deprecated: Tests\Feature\LabRequestTest::raise(): Implicitly marking parameter $tests as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\LabRequestTest.php on line 53
+PHP Deprecated:  Tests\Feature\InvoiceTest::raise(): Implicitly marking parameter $items as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\InvoiceTest.php on line 49
+PHP Deprecated:  Tests\Feature\LabRequestTest::raise(): Implicitly marking parameter $tests as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\LabRequestTest.php on line 53
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Unit\ExampleTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthat true is true[39m[90m                                                                                           [39m [90m0.02s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\AdminRouteAccessTest[39m
+  [32;1m✓[39;22m[90m [39m[90manonymous visitor cannot log in as another user[39m[90m                                                             [39m [90m3.79s[39m  
+  [32;1m✓[39;22m[90m [39m[90manonymous visitor cannot delete a user[39m[90m                                                                      [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90manonymous visitor cannot rewrite the role grants[39m[90m                                                            [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90manonymous visitor cannot read or replace branches[39m[90m                                                           [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mstaff who are not admin are kept out[39m[90m                                                                        [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90madmin can impersonate and logout returns to the real admin[39m[90m                                                  [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90madmin can still delete a user[39m[90m                                                                               [39m [90m0.20s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\AdmissionTest[39m
+  [32;1m✓[39;22m[90m [39m[90madmitting marks the bed occupied[39m[90m                                                                            [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma bed cannot hold two patients[39m[90m                                                                              [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma patient cannot occupy two beds[39m[90m                                                                            [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdischarge frees the bed for the next patient[39m[90m                                                                [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma discharged patient can be readmitted[39m[90m                                                                      [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdischarging twice is refused[39m[90m                                                                                [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdischarge cannot predate admission[39m[90m                                                                          [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90man occupied bed cannot be deleted[39m[90m                                                                           [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbed numbers are unique within a ward only[39m[90m                                                                   [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ward board reports free beds[39m[90m                                                                            [39m [90m1.83s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\AppointmentTest[39m
+  [32;1m✓[39;22m[90m [39m[90mbooking derives the end time and the slot label[39m[90m                                                             [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doctor cannot be double booked[39m[90m                                                                            [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mback to back appointments are allowed[39m[90m                                                                       [39m [90m0.52s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cancelled appointment frees the slot[39m[90m                                                                      [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtwo doctors can hold the same slot[39m[90m                                                                          [39m [90m0.78s[39m  
+  [32;1m✓[39;22m[90m [39m[90mediting an appointment does not clash with itself[39m[90m                                                           [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbooking requires a real patient and doctor[39m[90m                                                                  [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe day view only shows the requested date[39m[90m                                                                  [39m [90m0.77s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\BranchPackageVideoTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma video visit gets an unguessable room that survives edits[39m[90m                                                  [39m [90m0.84s[39m  
+  [32;1m✓[39;22m[90m [39m[90man in person visit has no room[39m[90m                                                                              [39m [90m0.62s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpackage contents show on the invoice[39m[90m                                                                        [39m [90m1.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90mservice kind is saved and shows in the day book[39m[90m                                                             [39m [90m1.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mrecords are stamped and lists filtered by branch[39m[90m                                                            [39m [90m0.79s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma user tied to a branch cannot switch[39m[90m                                                                       [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mscreens render[39m[90m                                                                                              [39m [90m1.34s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\CashTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma payment records who took it[39m[90m                                                                               [39m [90m0.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90mclosing a shift totals by mode and locks the payments[39m[90m                                                       [39m [90m1.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma payment is never in two closes[39m[90m                                                                            [39m [90m0.91s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cashier only closes their own payments[39m[90m                                                                    [39m [90m0.77s[39m  
+  [32;1m✓[39;22m[90m [39m[90mday book splits by department and patient group[39m[90m                                                             [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90msettlement pays oldest invoices first[39m[90m                                                                       [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90msettlement refuses more than is owed[39m[90m                                                                        [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma write off needs a reason and is not money collected[39m[90m                                                       [39m [90m0.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90mscreens render[39m[90m                                                                                              [39m [90m2.35s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ConcurrentWriteTest[39m
+  [32;1m✓[39;22m[90m [39m[90mregistrations get consecutive ids[39m[90m                                                                           [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma deleted patient number in the middle is not reissued[39m[90m                                                      [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery issued patient id is unique[39m[90m                                                                           [39m [90m0.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma sale cannot take more than is in stock[39m[90m                                                                    [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma rejected sale leaves no partial record[39m[90m                                                                    [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mstock never goes below zero across repeated sales[39m[90m                                                           [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90man invoice cannot be overpaid[39m[90m                                                                               [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpart payments settle an invoice exactly[39m[90m                                                                     [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma refused payment is not recorded at all[39m[90m                                                                    [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe legacy amount received column follows the payment rows[39m[90m                                                  [39m [90m0.25s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ConsultationTest[39m
+  [32;1m✓[39;22m[90m [39m[90msaving records the note and marks the patient with the doctor[39m[90m                                               [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90msave and discharge completes the visit[39m[90m                                                                      [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mlab tests ordered in the consult raise a lab request[39m[90m                                                        [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mallergies and past history carry to the next visit[39m[90m                                                          [39m [90m1.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90medd and gestational age are worked out from the lmp[39m[90m                                                         [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe text can be saved as a template[39m[90m                                                                         [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mscreens render[39m[90m                                                                                              [39m [90m2.11s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\DashboardTest[39m
+  [32;1m✓[39;22m[90m [39m[90mrecent appointments show names not ids[39m[90m                                                                      [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90mfinance includes accounting income and expenses[39m[90m                                                             [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbed occupancy ignores discharged stays[39m[90m                                                                      [39m [90m0.27s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\DoctorShareTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe most specific rule wins[39m[90m                                                                                 [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma service rule beats a department rule[39m[90m                                                                      [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma patient type rule applies only to that type[39m[90m                                                               [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe share is on the line after its part of the discount[39m[90m                                                     [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma referring doctor gets the referral percent[39m[90m                                                                [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma line can name its own doctor[39m[90m                                                                              [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doctor without a policy earns no share[39m[90m                                                                    [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mshares cannot be approved until the invoice is paid[39m[90m                                                         [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpaying writes one ledger expense per doctor[39m[90m                                                                 [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90man invoice with an approved share cannot be deleted[39m[90m                                                         [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mediting a rule does not change shares already worked out[39m[90m                                                    [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpolicy screens and report render[39m[90m                                                                            [39m [90m1.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90massigning doctors to a policy[39m[90m                                                                               [39m [90m0.22s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\DoctorTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma doctor can be added with only a name[39m[90m                                                                      [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe name is required[39m[90m                                                                                        [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtwo doctors cannot share an email address[39m[90m                                                                   [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma blank email does not clash with another blank email[39m[90m                                                       [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mediting a doctor keeps their own email[39m[90m                                                                      [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doctor with appointments is not deleted[39m[90m                                                                   [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doctor with no appointments is deleted[39m[90m                                                                    [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe list can be searched by department[39m[90m                                                                      [39m [90m0.56s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ExampleTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe application boots and answers the root route[39m[90m                                                            [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe dashboard is closed to guests[39m[90m                                                                           [39m [90m0.22s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\InvoiceTest[39m
+  [32;1m✓[39;22m[90m [39m[90man invoice stores its charges as rows[39m[90m                                                                       [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma new invoice is unpaid[39m[90m                                                                                     [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma part payment leaves a balance[39m[90m                                                                             [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpaying the balance settles the invoice[39m[90m                                                                      [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90moverpayment is refused[39m[90m                                                                                      [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe legacy amount received column is kept in step[39m[90m                                                           [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdiscount and tax apply to the total[39m[90m                                                                         [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma discount larger than the invoice is refused[39m[90m                                                               [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90man invoice needs at least one charge[39m[90m                                                                        [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma charge outside the price list can be added[39m[90m                                                                [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe price does not move when the price list changes[39m[90m                                                         [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90man invoice with money taken cannot be deleted[39m[90m                                                               [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90moutstanding and settled lists separate correctly[39m[90m                                                            [39m [90m0.35s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\LabRequestTest[39m
+  [32;1m✓[39;22m[90m [39m[90mraising a request creates one row per test[39m[90m                                                                  [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe reference range is copied onto the test[39m[90m                                                                 [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma request needs at least one test[39m[90m                                                                           [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mstatus becomes partial then reported[39m[90m                                                                        [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma blank box does not wipe a recorded result[39m[90m                                                                 [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe legacy summary columns are kept in step[39m[90m                                                                 [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe patient details are denormalised onto the request[39m[90m                                                       [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90moutstanding and reported lists separate correctly[39m[90m                                                           [39m [90m0.61s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma requested test cannot be deleted from the catalogue[39m[90m                                                       [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe catalogue refuses a duplicate test name[39m[90m                                                                 [39m [90m0.22s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ListFiltersTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe appointment day list treats blank filters as all[39m[90m                                                        [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mfiltering by another doctor still excludes the appointment[39m[90m                                                  [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mother lists accept blank filters[39m[90m                                                                            [39m [90m0.83s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\MedicalHistoryTest[39m
+  [32;1m✓[39;22m[90m [39m[90man entry is recorded against a patient[39m[90m                                                                      [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma title and notes are both required[39m[90m                                                                         [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90man entry needs a real patient[39m[90m                                                                               [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe date defaults to today when left blank[39m[90m                                                                  [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90man old entry keeps the details as they were[39m[90m                                                                 [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe list filters by patient[39m[90m                                                                                 [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90man entry can be edited and removed[39m[90m                                                                          [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma gateway is added disabled[39m[90m                                                                                 [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma secret is never rendered back into the page[39m[90m                                                               [39m [90m0.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma blank secret keeps the stored one[39m[90m                                                                         [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma typed secret replaces the stored one[39m[90m                                                                      [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mediting a gateway does not switch it off[39m[90m                                                                    [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmaking one gateway active disables the others[39m[90m                                                               [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtwo gateways cannot share a name[39m[90m                                                                            [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe screen says no card is charged yet[39m[90m                                                                      [39m [90m0.39s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\OpdQueueTest[39m
+  [32;1m✓[39;22m[90m [39m[90mcheck in hands out tokens in order per doctor per day[39m[90m                                                       [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mwaiting and treatment times come from the timestamps[39m[90m                                                        [39m [90m0.56s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma walk in gets a token and the visit fee billed[39m[90m                                                             [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma visit is billed only once[39m[90m                                                                                 [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe doctors own fee and shift win[39m[90m                                                                           [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma type price beats a fixed visit fee[39m[90m                                                                        [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma blank visit fee uses the patient type price[39m[90m                                                               [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbookings must fit the doctors slots once set[39m[90m                                                                [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma blocked day cannot be booked[39m[90m                                                                              [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mfree slots leave out bookings and blocks[39m[90m                                                                    [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mscreens render[39m[90m                                                                                              [39m [90m2.00s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\OtpAndCronAccessTest[39m
+  [32;1m✓[39;22m[90m [39m[90mcode check is rate limited[39m[90m                                                                                  [39m [90m0.56s[39m  
+  [32;1m✓[39;22m[90m [39m[90mverified is rate limited[39m[90m                                                                                    [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcorrect code logs in once only[39m[90m                                                                              [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mexpired code is rejected[39m[90m                                                                                    [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90munknown code id does not error[39m[90m                                                                              [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcron url needs the token[39m[90m                                                                                    [39m [90m0.38s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PatientChartTest[39m
+  [32;1m✓[39;22m[90m [39m[90man empty chart renders every section[39m[90m                                                                        [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe chart shows history visits and vitals[39m[90m                                                                   [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe chart shows a stay on the ward[39m[90m                                                                          [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbilling totals add up across invoices[39m[90m                                                                       [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doctor is pointed to record vitals and sees only allowed actions[39m[90m                                          [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90manother patients records never appear[39m[90m                                                                       [39m [90m0.24s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PatientTest[39m
+  [32;1m✓[39;22m[90m [39m[90mregistration stores a patient and derives the age[39m[90m                                                           [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mname is the only required field[39m[90m                                                                             [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mregistration rejects a missing name[39m[90m                                                                         [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpatient ids do not repeat after a deletion[39m[90m                                                                  [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90msearch matches name phone and patient id[39m[90m                                                                    [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90mediting updates the record and recalculates the age[39m[90m                                                         [39m [90m0.25s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PermissionEnforcementTest[39m
+  [32;1m✓[39;22m[90m [39m[90msync permissions fills the catalogue and grants it to admin[39m[90m                                                 [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90msync permissions does not regrant a right that was taken away[39m[90m                                               [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90msync permissions leaves school leftovers alone unless pruned[39m[90m                                                [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90man admin with the catalogue reaches the patient list[39m[90m                                                        [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma role with nothing granted is turned away[39m[90m                                                                  [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mgranting the single right lets that role in[39m[90m                                                                 [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mview does not carry delete with it[39m[90m                                                                          [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe no permission page explains itself[39m[90m                                                                      [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90man unauthenticated request goes to the login page not a fatal[39m[90m                                               [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe menu hides what the role cannot open[39m[90m                                                                    [39m [90m0.23s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PharmacyTest[39m
+  [32;1m✓[39;22m[90m [39m[90mdispensing takes the quantity out of stock[39m[90m                                                                  [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe catalogue price is used when none is given[39m[90m                                                              [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe sale price does not move when the catalogue changes[39m[90m                                                     [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mstock cannot go negative[39m[90m                                                                                    [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe same drug twice on one sale is counted together[39m[90m                                                         [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mreversing a sale puts the stock back[39m[90m                                                                        [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtotals apply discount and tax[39m[90m                                                                               [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90man item outside the catalogue can be sold[39m[90m                                                                   [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma sale needs at least one item[39m[90m                                                                              [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma counter sale needs no patient[39m[90m                                                                             [39m [90m0.22s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PrescriptionTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma prescription stores its drugs as rows[39m[90m                                                                     [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe legacy summary column is kept in step[39m[90m                                                                   [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma prescription needs at least one medicine[39m[90m                                                                  [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mblank medicine rows are dropped[39m[90m                                                                             [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma drug outside the catalogue can still be written[39m[90m                                                           [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mprescriptions can be searched by drug[39m[90m                                                                       [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mediting replaces the drug list[39m[90m                                                                              [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma prescribed medicine cannot be deleted from the catalogue[39m[90m                                                  [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe catalogue refuses a duplicate name and pack[39m[90m                                                             [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma category with medicines in it cannot be removed[39m[90m                                                           [39m [90m0.24s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PricingTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma clean install has a general type[39m[90m                                                                          [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mregistration stores the new fields and formats the cnic[39m[90m                                                     [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma patient registered without a type is general[39m[90m                                                              [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma malformed cnic is refused[39m[90m                                                                                 [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpatients can be found by cnic or old mr number[39m[90m                                                              [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe price list is saved per type and setting[39m[90m                                                                [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90man invoice is priced from the patients type and setting[39m[90m                                                     [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma type without a price pays the list price[39m[90m                                                                  [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mchanging prices later leaves old invoices alone[39m[90m                                                             [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90madjust starts from the list price when a type has none[39m[90m                                                      [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcopy replaces the target list[39m[90m                                                                               [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe price list downloads as csv[39m[90m                                                                             [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma type in use is switched off not deleted[39m[90m                                                                   [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mhealth card and wristband print with a barcode[39m[90m                                                              [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpricing screens render[39m[90m                                                                                      [39m [90m1.74s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma view only role sees no edit controls[39m[90m                                                                      [39m [90m0.28s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\QaFixesOct22Test[39m
+  [32;1m✓[39;22m[90m [39m[90madding a doctor with a username creates a linked doctor login[39m[90m                                               [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mediting a doctor keeps the login and can change its password[39m[90m                                                [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma username cannot be reused and a new login needs a password[39m[90m                                                [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma staff member gets a login in their own role[39m[90m                                                               [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90madding a doctor without login fields creates no login[39m[90m                                                       [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doctor does not see admin or accounting menus but has my profile[39m[90m                                          [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90man admin sees the admin menus[39m[90m                                                                               [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90madmin pages are closed to other roles by url[39m[90m                                                                [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe activity log opens for an admin[39m[90m                                                                         [39m [90m2.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doctor with the grant can register a patient[39m[90m                                                              [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90man uploaded report is private and opens only for staff with access[39m[90m                                          [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90man old public report is moved to private storage when opened[39m[90m                                                [39m [90m0.49s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\QaFixesOct28Test[39m
+  [32;1m✓[39;22m[90m [39m[90mreset puts a types prices back to the list price[39m[90m                                                            [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90mreset of opd only keeps the ipd prices[39m[90m                                                                      [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe invoice prints from a page of its own[39m[90m                                                                   [39m [90m0.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90man appointment saved as arrived gets a token[39m[90m                                                                [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcalling in a visit without a token issues one[39m[90m                                                               [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cnic already on file is refused[39m[90m                                                                           [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma shared phone is warned about and can be accepted[39m[90m                                                          [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mfree slots today leave out times that have passed[39m[90m                                                           [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbooking a time that has passed is refused[39m[90m                                                                   [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma second fee for the same visits is refused and ties go to the first[39m[90m                                        [39m [90m0.24s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\RadiologyTest[39m
+  [32;1m✓[39;22m[90m [39m[90mordering with billing raises one invoice[39m[90m                                                                    [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90man exam is billed once[39m[90m                                                                                      [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe report needs an impression and is stamped[39m[90m                                                               [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma reported exam cannot be cancelled[39m[90m                                                                         [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe worklist shows open orders urgent first[39m[90m                                                                 [39m [90m0.59s[39m  
+  [32;1m✓[39;22m[90m [39m[90mradiology can be ordered from the consultation[39m[90m                                                              [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mscreens render[39m[90m                                                                                              [39m [90m1.28s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ReportTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe report menu opens[39m[90m                                                                                       [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90moutstanding lab work lists only the unreported test[39m[90m                                                         [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma test waiting more than three days counts as overdue[39m[90m                                                       [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdrug usage shows prescribed against dispensed[39m[90m                                                               [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdrug usage respects the date range[39m[90m                                                                          [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdebtors shows the remaining balance not the invoice total[39m[90m                                                   [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma settled invoice is not a debt[39m[90m                                                                             [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90moccupancy counts an open admission[39m[90m                                                                          [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90moccupancy reports average length of stay[39m[90m                                                                    [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma reversed date range is swapped rather than refused[39m[90m                                                        [39m [90m0.26s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\RoleGroupsTest[39m
+  [32;1m✓[39;22m[90m [39m[90mreceptionist is a grantable role[39m[90m                                                                            [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma receptionist with patient view can open patients[39m[90m                                                          [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe user form offers only real roles[39m[90m                                                                        [39m [90m0.46s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ServicePriceListTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma service can be added with a price[39m[90m                                                                         [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma service can be added without a price[39m[90m                                                                      [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe price list refuses a duplicate service[39m[90m                                                                  [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma negative price is rejected[39m[90m                                                                                [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma price can be corrected in place[39m[90m                                                                           [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90man invoiced service is not deleted[39m[90m                                                                          [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90man unused service is deleted[39m[90m                                                                                [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mraising the price later does not change an existing invoice[39m[90m                                                 [39m [90m0.23s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\StaffTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery staff type accepts a name only record with data set "nurse"[39m[90m                                           [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type accepts a name only record with data set "pharmacist"[39m[90m                                      [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type accepts a name only record with data set "laboratorist"[39m[90m                                    [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type accepts a name only record with data set "receptionist"[39m[90m                                    [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type accepts a name only record with data set "accountant"[39m[90m                                      [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type lists and edits with data set "nurse"[39m[90m                                                      [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type lists and edits with data set "pharmacist"[39m[90m                                                 [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type lists and edits with data set "laboratorist"[39m[90m                                               [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type lists and edits with data set "receptionist"[39m[90m                                               [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery staff type lists and edits with data set "accountant"[39m[90m                                                 [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90man unknown staff type is a 404 not a guessed table[39m[90m                                                          [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe name is required[39m[90m                                                                                        [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtwo staff of one type cannot share an email[39m[90m                                                                 [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe same email may appear under two different types[39m[90m                                                         [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mnurse and staff permissions are separate[39m[90m                                                                    [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma department can be added and renamed[39m[90m                                                                       [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mrenaming a department carries its doctors with it[39m[90m                                                           [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma department with doctors is not deleted[39m[90m                                                                    [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90man empty department is deleted[39m[90m                                                                              [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe list refuses a duplicate department[39m[90m                                                                     [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90madopt picks up departments only used by doctors[39m[90m                                                             [39m [90m0.44s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe doctor form offers the department list[39m[90m                                                                  [39m [90m0.64s[39m  
+
+  [90mTests:[39m    [32;1m273 passed[39;22m[90m (931 assertions)[39m
+  [90mDuration:[39m [39m101.64s[39m
+

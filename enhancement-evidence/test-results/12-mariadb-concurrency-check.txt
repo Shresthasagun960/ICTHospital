@@ -1,0 +1,33 @@
+Concurrency check run 2026-11-28 20:15:00 against MariaDB (database icthospital_race, synthetic data)
+Each scenario: 6 separate PHP processes bootstrapped, then released at the same instant.
+Verification below runs against the same database (DB_DATABASE=icthospital_race).
+
+== scenario: booking
+worker 0 (741 ms): REFUSED That time is no longer available. Please pick another slot.
+worker 1 (823 ms): BOOKED BK-261128-JZPWR
+worker 2 (875 ms): REFUSED That time is no longer available. Please pick another slot.
+worker 3 (885 ms): REFUSED That time is no longer available. Please pick another slot.
+worker 4 (847 ms): REFUSED That time is no longer available. Please pick another slot.
+worker 5 (817 ms): REFUSED That time is no longer available. Please pick another slot.
+
+== scenario: deposit
+worker 0 (222 ms): REFUSED The patient has only 0.00 of deposit available.
+worker 1 (235 ms): REFUSED The patient has only 0.00 of deposit available.
+worker 2 (231 ms): REFUSED The patient has only 0.00 of deposit available.
+worker 3 (209 ms): REFUSED The patient has only 0.00 of deposit available.
+worker 4 (243 ms): APPLIED 1000
+worker 5 (243 ms): REFUSED The patient has only 0.00 of deposit available.
+
+== scenario: dispense
+worker 0 (172 ms): DISPENSED 4
+worker 1 (203 ms): REFUSED Only 2 of Race Tablets can be dispensed, and the sale asks for 4.
+worker 2 (222 ms): REFUSED Only 2 of Race Tablets can be dispensed, and the sale asks for 4.
+worker 3 (249 ms): REFUSED Only 2 of Race Tablets can be dispensed, and the sale asks for 4.
+worker 4 (137 ms): DISPENSED 4
+worker 5 (181 ms): REFUSED Only 2 of Race Tablets can be dispensed, and the sale asks for 4.
+
+Driver: mysql 11.4.14-MariaDB
+Appointments holding the contested 10:00 slot: 1 (expected 1)
+Deposit money applied across 6 invoices: 1000 of 1000.00 deposited (expected 1000)
+Deposit row: amount 1000.00, applied 1000.00, remaining 0 (expected remaining 0, never negative)
+Medicine stock after racing sales of 4 units from 10: quantity 2, batch sum 2 (expected 2 and equal, never negative)

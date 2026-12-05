@@ -1,0 +1,7 @@
+$ php artisan hospital:pharmacy-alerts
+Alerts raised: 0, refreshed: 8, resolved: 0.
+Active now: 2 expired, 2 expiring soon, 4 low stock.
+
+$ php artisan hospital:pharmacy-alerts   (second run: no duplicate alerts)
+Alerts raised: 0, refreshed: 8, resolved: 0.
+Active now: 2 expired, 2 expiring soon, 4 low stock.

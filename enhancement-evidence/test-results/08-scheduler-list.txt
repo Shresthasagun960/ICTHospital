@@ -1,0 +1,5 @@
+
+  0   * * * *  php artisan inspire ..................................................... Next Due: 26 minutes from now
+  */5 * * * *  php artisan hospital:appointment-reminder ................................. Next Due: 1 minute from now
+  0   * * * *  php artisan hospital:pharmacy-alerts .................................... Next Due: 26 minutes from now
+

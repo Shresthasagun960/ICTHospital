@@ -1,0 +1,30 @@
+
+  GET|HEAD   deposits ........................................................................ DepositController@index
+             ⇂ web
+             ⇂ auth
+             ⇂ checkPermission:patient_deposit
+  POST       deposits ........................................................................ DepositController@store
+             ⇂ web
+             ⇂ auth
+             ⇂ checkPermission:patient_deposit
+  GET|HEAD   deposits/create ................................................................ DepositController@create
+             ⇂ web
+             ⇂ auth
+             ⇂ checkPermission:patient_deposit
+  GET|HEAD   deposits/report ................................................................ DepositController@report
+             ⇂ web
+             ⇂ auth
+             ⇂ checkPermission:patient_deposit
+  GET|HEAD   deposits/{id} .................................................................... DepositController@show
+             ⇂ web
+             ⇂ auth
+             ⇂ checkPermission:patient_deposit
+  GET|HEAD   deposits/{id}/receipt ......................................................... DepositController@receipt
+             ⇂ web
+             ⇂ auth
+             ⇂ checkPermission:patient_deposit
+  POST       deposits/{id}/refund ........................................................... DepositController@refund
+             ⇂ web
+             ⇂ auth
+             ⇂ checkPermission:deposit_refund
+  GET|HEAD   patients/{id}/deposits ...................................................... DepositController@statement

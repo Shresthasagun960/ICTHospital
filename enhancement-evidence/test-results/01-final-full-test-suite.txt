@@ -1,0 +1,446 @@
+
+Deprecated: Tests\Feature\InvoiceTest::raise(): Implicitly marking parameter $items as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\InvoiceTest.php on line 49
+
+Deprecated: Tests\Feature\LabRequestTest::raise(): Implicitly marking parameter $tests as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\LabRequestTest.php on line 53
+PHP Deprecated:  Tests\Feature\InvoiceTest::raise(): Implicitly marking parameter $items as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\InvoiceTest.php on line 49
+PHP Deprecated:  Tests\Feature\LabRequestTest::raise(): Implicitly marking parameter $tests as nullable is deprecated, the explicit nullable type must be used instead in D:\Saritex\hospital\ICTHospital-main\tests\Feature\LabRequestTest.php on line 53
+
+   PASS  Tests\Unit\DateRangeTest
+  ✓ presets cover today week month and last thirty days                                                          0.11s  
+  ✓ custom ranges are parsed ordered and capped                                                                  0.03s  
+  ✓ csv cells that look like formulas are neutralised
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                                                            0.02s  
+
+   PASS  Tests\Feature\AdminRouteAccessTest
+  ✓ anonymous visitor cannot log in as another user                                                              3.75s  
+  ✓ anonymous visitor cannot delete a user                                                                       0.21s  
+  ✓ anonymous visitor cannot rewrite the role grants                                                             0.36s  
+  ✓ anonymous visitor cannot read or replace branches                                                            0.23s  
+  ✓ staff who are not admin are kept out                                                                         0.21s  
+  ✓ admin can impersonate and logout returns to the real admin                                                   0.23s  
+  ✓ admin can still delete a user                                                                                0.20s  
+
+   PASS  Tests\Feature\AdmissionTest
+  ✓ admitting marks the bed occupied                                                                             0.25s  
+  ✓ a bed cannot hold two patients                                                                               0.25s  
+  ✓ a patient cannot occupy two beds                                                                             0.25s  
+  ✓ discharge frees the bed for the next patient                                                                 0.25s  
+  ✓ a discharged patient can be readmitted                                                                       0.33s  
+  ✓ discharging twice is refused                                                                                 0.38s  
+  ✓ discharge cannot predate admission                                                                           0.28s  
+  ✓ an occupied bed cannot be deleted                                                                            0.28s  
+  ✓ bed numbers are unique within a ward only                                                                    0.29s  
+  ✓ the ward board reports free beds                                                                             0.37s  
+
+   PASS  Tests\Feature\AppointmentTest
+  ✓ booking derives the end time and the slot label                                                              0.38s  
+  ✓ a doctor cannot be double booked                                                                             0.30s  
+  ✓ back to back appointments are allowed                                                                        0.34s  
+  ✓ a cancelled appointment frees the slot                                                                       0.27s  
+  ✓ two doctors can hold the same slot                                                                           0.46s  
+  ✓ editing an appointment does not clash with itself                                                            0.34s  
+  ✓ booking requires a real patient and doctor                                                                   0.36s  
+  ✓ the day view only shows the requested date                                                                   0.41s  
+
+   PASS  Tests\Feature\BranchPackageVideoTest
+  ✓ a video visit gets an unguessable room that survives edits                                                   0.41s  
+  ✓ an in person visit has no room                                                                               0.24s  
+  ✓ package contents show on the invoice                                                                         0.34s  
+  ✓ service kind is saved and shows in the day book                                                              0.29s  
+  ✓ records are stamped and lists filtered by branch                                                             0.33s  
+  ✓ a user tied to a branch cannot switch                                                                        0.20s  
+  ✓ screens render                                                                                               0.36s  
+
+   PASS  Tests\Feature\CashTest
+  ✓ a payment records who took it                                                                                0.25s  
+  ✓ closing a shift totals by mode and locks the payments                                                        0.35s  
+  ✓ a payment is never in two closes                                                                             0.29s  
+  ✓ a cashier only closes their own payments                                                                     0.30s  
+  ✓ day book splits by department and patient group                                                              0.35s  
+  ✓ settlement pays oldest invoices first                                                                        0.27s  
+  ✓ settlement refuses more than is owed                                                                         0.28s  
+  ✓ a write off needs a reason and is not money collected                                                        0.29s  
+  ✓ screens render                                                                                               0.35s  
+
+   PASS  Tests\Feature\ConcurrentWriteTest
+  ✓ registrations get consecutive ids                                                                            0.27s  
+  ✓ a deleted patient number in the middle is not reissued                                                       0.25s  
+  ✓ every issued patient id is unique                                                                            0.30s  
+  ✓ a sale cannot take more than is in stock                                                                     0.25s  
+  ✓ a rejected sale leaves no partial record                                                                     0.22s  
+  ✓ stock never goes below zero across repeated sales                                                            0.32s  
+  ✓ an invoice cannot be overpaid                                                                                0.42s  
+  ✓ part payments settle an invoice exactly                                                                      0.26s  
+  ✓ a refused payment is not recorded at all                                                                     0.25s  
+  ✓ the legacy amount received column follows the payment rows                                                   0.25s  
+
+   PASS  Tests\Feature\ConsultationTest
+  ✓ saving records the note and marks the patient with the doctor                                                0.30s  
+  ✓ save and discharge completes the visit                                                                       0.20s  
+  ✓ lab tests ordered in the consult raise a lab request                                                         0.25s  
+  ✓ allergies and past history carry to the next visit                                                           0.28s  
+  ✓ edd and gestational age are worked out from the lmp                                                          0.23s  
+  ✓ the text can be saved as a template                                                                          0.25s  
+  ✓ screens render                                                                                               0.37s  
+
+   PASS  Tests\Feature\DashboardTest
+  ✓ recent appointments show names not ids                                                                       0.35s  
+  ✓ finance includes accounting income and expenses                                                              0.28s  
+  ✓ bed occupancy ignores discharged stays                                                                       0.31s  
+
+   PASS  Tests\Feature\DoctorShareTest
+  ✓ the most specific rule wins                                                                                  0.28s  
+  ✓ a service rule beats a department rule                                                                       0.27s  
+  ✓ a patient type rule applies only to that type                                                                0.26s  
+  ✓ the share is on the line after its part of the discount                                                      0.28s  
+  ✓ a referring doctor gets the referral percent                                                                 0.21s  
+  ✓ a line can name its own doctor                                                                               0.25s  
+  ✓ a doctor without a policy earns no share                                                                     0.25s  
+  ✓ shares cannot be approved until the invoice is paid                                                          0.30s  
+  ✓ paying writes one ledger expense per doctor                                                                  0.25s  
+  ✓ an invoice with an approved share cannot be deleted                                                          0.28s  
+  ✓ editing a rule does not change shares already worked out                                                     0.26s  
+  ✓ policy screens and report render                                                                             0.35s  
+  ✓ assigning doctors to a policy                                                                                0.24s  
+
+   PASS  Tests\Feature\DoctorTest
+  ✓ a doctor can be added with only a name                                                                       0.28s  
+  ✓ the name is required                                                                                         0.25s  
+  ✓ two doctors cannot share an email address                                                                    0.24s  
+  ✓ a blank email does not clash with another blank email                                                        0.21s  
+  ✓ editing a doctor keeps their own email                                                                       0.22s  
+  ✓ a doctor with appointments is not deleted                                                                    0.24s  
+  ✓ a doctor with no appointments is deleted                                                                     0.26s  
+  ✓ the list can be searched by department                                                                       0.27s  
+
+   PASS  Tests\Feature\Enhancements\AppointmentReminderTest
+  ✓ the due interval is the nearest one not yet passed                                                           0.27s  
+  ✓ the command sends once per interval and is safe to rerun                                                     0.28s  
+  ✓ the database refuses a duplicate notification row                                                            0.24s  
+  ✓ intervals are configurable                                                                                   0.26s  
+  ✓ switching reminders off queues nothing                                                                       0.22s  
+  ✓ cancelled appointments are not reminded and pending reminders are cancelled                                  0.25s  
+  ✓ a rescheduled appointment gets a reminder for its new time                                                   0.27s  
+  ✓ a stale reminder is not delivered after the appointment moves                                                0.24s  
+  ✓ failures are recorded and retried up to the limit                                                            0.28s  
+  ✓ sms without a configured provider is failed and never reported as sent                                       0.27s  
+  ✓ email on the log transport is recorded as logged only                                                        0.27s  
+  ✓ email on a real transport is sent                                                                            0.26s  
+  ✓ patients without contact details are skipped                                                                 0.25s  
+  ✓ confirmation is sent when staff book an appointment                                                          0.24s  
+  ✓ admins can configure reminders with validation                                                               0.24s  
+  ✓ notification history shows status and is permission gated                                                    0.77s  
+
+   PASS  Tests\Feature\Enhancements\ManagementDashboardTest
+  ✓ dashboard figures match the underlying records                                                               0.31s  
+  ✓ doctor utilisation uses the weekly schedule                                                                  0.28s  
+  ✓ date filters change the figures                                                                              0.42s  
+  ✓ branch filters narrow branch aware figures                                                                   0.40s  
+  ✓ dashboard operations and reports render                                                                      0.70s  
+  ✓ alert centre collects operational alerts                                                                     0.34s  
+  ✓ access is role based and alerts follow permissions                                                           0.49s  
+  ✓ new permissions are in the catalogue and granted to admin                                                    0.29s  
+
+   PASS  Tests\Feature\Enhancements\PatientDepositTest
+  ✓ recording a deposit creates a reference receipt and ledger entry                                             0.30s  
+  ✓ deposit input is validated                                                                                   0.23s  
+  ✓ balance adds up across multiple deposits                                                                     0.32s  
+  ✓ part of a deposit can be applied to an invoice                                                               0.27s  
+  ✓ a deposit can part pay an invoice and be fully used                                                          0.27s  
+  ✓ application spans deposits oldest first                                                                      0.32s  
+  ✓ cannot apply more than the deposit balance or the invoice balance                                            0.29s  
+  ✓ the same balance cannot be spent twice                                                                       0.47s  
+  ✓ another patients deposit is never used                                                                       0.25s  
+  ✓ refunds need the refund permission                                                                           0.31s  
+  ✓ refunds are limited to the unused amount and need a reason                                                   0.28s  
+  ✓ the ledger always reconciles with the deposit rows                                                           0.33s  
+  ✓ deposit settlements are not counted as drawer cash                                                           0.31s  
+  ✓ deposit screens and reports render and filter                                                                0.45s  
+
+   PASS  Tests\Feature\Enhancements\PatientFeedbackTest
+  ✓ a patient can rate a completed visit                                                                         0.31s  
+  ✓ ratings are validated on the server                                                                          0.26s  
+  ✓ feedback can only be given once per visit                                                                    0.23s  
+  ✓ incomplete and old visits are not eligible                                                                   0.28s  
+  ✓ a patient cannot rate someone elses visit                                                                    0.26s  
+  ✓ low ratings are flagged for attention                                                                        0.25s  
+  ✓ staff need permission to read feedback and can filter it                                                     0.43s  
+  ✓ moderation marks reviewed and can hide from averages                                                         0.27s  
+  ✓ feedback exports to csv                                                                                      0.25s  
+
+   PASS  Tests\Feature\Enhancements\PharmacyBatchAlertTest
+  ✓ a new medicine with stock gets an opening batch                                                              0.28s  
+  ✓ receiving a batch adds stock and records the movement                                                        0.28s  
+  ✓ dispensing takes the earliest expiring batch first                                                           0.27s  
+  ✓ expired stock is never dispensed                                                                             0.25s  
+  ✓ only in date units count towards a sale                                                                      0.29s  
+  ✓ reversing a sale returns units to the same batches                                                           0.29s  
+  ✓ low stock alerts are raised and resolved automatically                                                       0.30s  
+  ✓ expiry alerts follow the warning period and are not duplicated                                               0.25s  
+  ✓ acknowledged alerts stay acknowledged until the condition clears                                             0.80s  
+  ✓ writing off an expired batch records wastage and clears the alert                                            0.27s  
+  ✓ adjustments cannot make stock negative or write off upwards                                                  0.28s  
+  ✓ stock adjustment requires its own permission                                                                 0.22s  
+  ✓ editing a medicine cannot overwrite batch tracked stock                                                      0.27s  
+  ✓ pharmacy screens render with live data                                                                       0.42s  
+
+   PASS  Tests\Feature\Enhancements\SelfBookingTest
+  ✓ a new patient can register and gets a hospital record                                                        0.30s  
+  ✓ registration validates input and rejects bots                                                                0.32s  
+  ✓ an existing patient can link only with matching details                                                      0.25s  
+  ✓ patient login and logout                                                                                     0.54s  
+  ✓ the portal lists only bookable doctors without private contact details                                       0.33s  
+  ✓ only genuinely free slots are offered                                                                        0.31s  
+  ✓ minimum notice hides slots that start too soon                                                               0.24s  
+  ✓ a patient can book an available slot and gets a reference                                                    0.30s  
+  ✓ booking requires a signed in patient                                                                         0.26s  
+  ✓ staff session does not grant portal access                                                                   0.24s  
+  ✓ invalid and unavailable slots are refused                                                                    0.27s  
+  ✓ a slot taken by another patient cannot be double booked                                                      0.28s  
+  ✓ back to back requests for the same slot yield one booking                                                    0.25s  
+  ✓ duplicate bookings by the same patient are prevented                                                         0.30s  
+  ✓ the limit on upcoming bookings is enforced                                                                   0.30s  
+  ✓ switching online booking off blocks new bookings                                                             0.23s  
+  ✓ a patient cannot see or change another patients appointment                                                  0.29s  
+  ✓ cancellation follows the policy and frees the slot                                                           0.35s  
+  ✓ cancellation is refused inside the cut off                                                                   0.28s  
+  ✓ rescheduling moves the booking and is limited                                                                0.44s  
+  ✓ rescheduling to an occupied slot is refused                                                                  0.34s  
+  ✓ patients see upcoming and previous appointments                                                              0.34s  
+  ✓ online bookings are visible to staff with a source filter                                                    0.32s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application boots and answers the root route                                                             0.27s  
+  ✓ the dashboard is closed to guests                                                                            0.22s  
+
+   PASS  Tests\Feature\InvoiceTest
+  ✓ an invoice stores its charges as rows                                                                        0.25s  
+  ✓ a new invoice is unpaid                                                                                      0.25s  
+  ✓ a part payment leaves a balance                                                                              0.26s  
+  ✓ paying the balance settles the invoice                                                                       0.27s  
+  ✓ overpayment is refused                                                                                       0.29s  
+  ✓ the legacy amount received column is kept in step                                                            0.32s  
+  ✓ discount and tax apply to the total                                                                          0.32s  
+  ✓ a discount larger than the invoice is refused                                                                0.27s  
+  ✓ an invoice needs at least one charge                                                                         0.28s  
+  ✓ a charge outside the price list can be added                                                                 0.33s  
+  ✓ the price does not move when the price list changes                                                          0.35s  
+  ✓ an invoice with money taken cannot be deleted                                                                0.30s  
+  ✓ outstanding and settled lists separate correctly                                                             0.41s  
+
+   PASS  Tests\Feature\LabRequestTest
+  ✓ raising a request creates one row per test                                                                   0.26s  
+  ✓ the reference range is copied onto the test                                                                  0.38s  
+  ✓ a request needs at least one test                                                                            0.34s  
+  ✓ status becomes partial then reported                                                                         0.40s  
+  ✓ a blank box does not wipe a recorded result                                                                  0.27s  
+  ✓ the legacy summary columns are kept in step                                                                  0.22s  
+  ✓ the patient details are denormalised onto the request                                                        0.21s  
+  ✓ outstanding and reported lists separate correctly                                                            0.32s  
+  ✓ a requested test cannot be deleted from the catalogue                                                        0.25s  
+  ✓ the catalogue refuses a duplicate test name                                                                  0.22s  
+
+   PASS  Tests\Feature\ListFiltersTest
+  ✓ the appointment day list treats blank filters as all                                                         0.36s  
+  ✓ filtering by another doctor still excludes the appointment                                                   0.29s  
+  ✓ other lists accept blank filters                                                                             0.43s  
+
+   PASS  Tests\Feature\MedicalHistoryTest
+  ✓ an entry is recorded against a patient                                                                       0.24s  
+  ✓ a title and notes are both required                                                                          0.23s  
+  ✓ an entry needs a real patient                                                                                0.22s  
+  ✓ the date defaults to today when left blank                                                                   0.23s  
+  ✓ an old entry keeps the details as they were                                                                  0.22s  
+  ✓ the list filters by patient                                                                                  0.25s  
+  ✓ an entry can be edited and removed                                                                           0.21s  
+  ✓ a gateway is added disabled                                                                                  0.23s  
+  ✓ a secret is never rendered back into the page                                                                0.28s  
+  ✓ a blank secret keeps the stored one                                                                          0.25s  
+  ✓ a typed secret replaces the stored one                                                                       0.22s  
+  ✓ editing a gateway does not switch it off                                                                     0.25s  
+  ✓ making one gateway active disables the others                                                                0.27s  
+  ✓ two gateways cannot share a name                                                                             0.25s  
+  ✓ the screen says no card is charged yet                                                                       0.27s  
+
+   PASS  Tests\Feature\OpdQueueTest
+  ✓ check in hands out tokens in order per doctor per day                                                        0.37s  
+  ✓ waiting and treatment times come from the timestamps                                                         0.32s  
+  ✓ a walk in gets a token and the visit fee billed                                                              0.27s  
+  ✓ a visit is billed only once                                                                                  0.30s  
+  ✓ the doctors own fee and shift win                                                                            0.21s  
+  ✓ a type price beats a fixed visit fee                                                                         0.28s  
+  ✓ a blank visit fee uses the patient type price                                                                0.27s  
+  ✓ bookings must fit the doctors slots once set                                                                 0.29s  
+  ✓ a blocked day cannot be booked                                                                               0.27s  
+  ✓ free slots leave out bookings and blocks                                                                     0.29s  
+  ✓ screens render                                                                                               0.40s  
+
+   PASS  Tests\Feature\OtpAndCronAccessTest
+  ✓ code check is rate limited                                                                                   0.33s  
+  ✓ verified is rate limited                                                                                     0.26s  
+  ✓ correct code logs in once only                                                                               0.27s  
+  ✓ expired code is rejected                                                                                     0.25s  
+  ✓ unknown code id does not error                                                                               0.23s  
+  ✓ cron url needs the token                                                                                     0.24s  
+
+   PASS  Tests\Feature\PatientChartTest
+  ✓ an empty chart renders every section                                                                         0.28s  
+  ✓ the chart shows history visits and vitals                                                                    0.27s  
+  ✓ the chart shows a stay on the ward                                                                           0.29s  
+  ✓ billing totals add up across invoices                                                                        0.32s  
+  ✓ a doctor is pointed to record vitals and sees only allowed actions                                           0.28s  
+  ✓ another patients records never appear                                                                        0.30s  
+
+   PASS  Tests\Feature\PatientTest
+  ✓ registration stores a patient and derives the age                                                            0.22s  
+  ✓ name is the only required field                                                                              0.21s  
+  ✓ registration rejects a missing name                                                                          0.26s  
+  ✓ patient ids do not repeat after a deletion                                                                   0.22s  
+  ✓ search matches name phone and patient id                                                                     0.33s  
+  ✓ editing updates the record and recalculates the age                                                          0.26s  
+
+   PASS  Tests\Feature\PermissionEnforcementTest
+  ✓ sync permissions fills the catalogue and grants it to admin                                                  0.23s  
+  ✓ sync permissions does not regrant a right that was taken away                                                0.22s  
+  ✓ sync permissions leaves school leftovers alone unless pruned                                                 0.24s  
+  ✓ an admin with the catalogue reaches the patient list                                                         0.26s  
+  ✓ a role with nothing granted is turned away                                                                   0.21s  
+  ✓ granting the single right lets that role in                                                                  0.21s  
+  ✓ view does not carry delete with it                                                                           0.22s  
+  ✓ the no permission page explains itself                                                                       0.21s  
+  ✓ an unauthenticated request goes to the login page not a fatal                                                0.20s  
+  ✓ the menu hides what the role cannot open                                                                     0.25s  
+
+   PASS  Tests\Feature\PharmacyTest
+  ✓ dispensing takes the quantity out of stock                                                                   0.27s  
+  ✓ the catalogue price is used when none is given                                                               0.26s  
+  ✓ the sale price does not move when the catalogue changes                                                      0.29s  
+  ✓ stock cannot go negative                                                                                     0.23s  
+  ✓ the same drug twice on one sale is counted together                                                          0.24s  
+  ✓ reversing a sale puts the stock back                                                                         0.26s  
+  ✓ totals apply discount and tax                                                                                0.26s  
+  ✓ an item outside the catalogue can be sold                                                                    0.22s  
+  ✓ a sale needs at least one item                                                                               0.24s  
+  ✓ a counter sale needs no patient                                                                              0.23s  
+
+   PASS  Tests\Feature\PrescriptionTest
+  ✓ a prescription stores its drugs as rows                                                                      0.27s  
+  ✓ the legacy summary column is kept in step                                                                    0.23s  
+  ✓ a prescription needs at least one medicine                                                                   0.24s  
+  ✓ blank medicine rows are dropped                                                                              0.26s  
+  ✓ a drug outside the catalogue can still be written                                                            0.26s  
+  ✓ prescriptions can be searched by drug                                                                        0.30s  
+  ✓ editing replaces the drug list                                                                               0.23s  
+  ✓ a prescribed medicine cannot be deleted from the catalogue                                                   0.22s  
+  ✓ the catalogue refuses a duplicate name and pack                                                              0.27s  
+  ✓ a category with medicines in it cannot be removed                                                            0.28s  
+
+   PASS  Tests\Feature\PricingTest
+  ✓ a clean install has a general type                                                                           0.24s  
+  ✓ registration stores the new fields and formats the cnic                                                      0.22s  
+  ✓ a patient registered without a type is general                                                               0.25s  
+  ✓ a malformed cnic is refused                                                                                  0.25s  
+  ✓ patients can be found by cnic or old mr number                                                               0.29s  
+  ✓ the price list is saved per type and setting                                                                 0.23s  
+  ✓ an invoice is priced from the patients type and setting                                                      0.27s  
+  ✓ a type without a price pays the list price                                                                   0.27s  
+  ✓ changing prices later leaves old invoices alone                                                              0.25s  
+  ✓ adjust starts from the list price when a type has none                                                       0.25s  
+  ✓ copy replaces the target list                                                                                0.21s  
+  ✓ the price list downloads as csv                                                                              0.24s  
+  ✓ a type in use is switched off not deleted                                                                    0.25s  
+  ✓ health card and wristband print with a barcode                                                               0.25s  
+  ✓ pricing screens render                                                                                       0.34s  
+  ✓ a view only role sees no edit controls                                                                       0.26s  
+
+   PASS  Tests\Feature\QaFixesOct22Test
+  ✓ adding a doctor with a username creates a linked doctor login                                                0.25s  
+  ✓ editing a doctor keeps the login and can change its password                                                 0.22s  
+  ✓ a username cannot be reused and a new login needs a password                                                 0.24s  
+  ✓ a staff member gets a login in their own role                                                                0.25s  
+  ✓ adding a doctor without login fields creates no login                                                        0.22s  
+  ✓ a doctor does not see admin or accounting menus but has my profile                                           0.28s  
+  ✓ an admin sees the admin menus                                                                                0.29s  
+  ✓ admin pages are closed to other roles by url                                                                 0.28s  
+  ✓ the activity log opens for an admin                                                                          0.32s  
+  ✓ a doctor with the grant can register a patient                                                               0.29s  
+  ✓ an uploaded report is private and opens only for staff with access                                           0.32s  
+  ✓ an old public report is moved to private storage when opened                                                 0.38s  
+
+   PASS  Tests\Feature\QaFixesOct28Test
+  ✓ reset puts a types prices back to the list price                                                             0.31s  
+  ✓ reset of opd only keeps the ipd prices                                                                       0.20s  
+  ✓ the invoice prints from a page of its own                                                                    0.29s  
+  ✓ an appointment saved as arrived gets a token                                                                 0.24s  
+  ✓ calling in a visit without a token issues one                                                                0.24s  
+  ✓ a cnic already on file is refused                                                                            0.26s  
+  ✓ a shared phone is warned about and can be accepted                                                           0.25s  
+  ✓ free slots today leave out times that have passed                                                            0.24s  
+  ✓ booking a time that has passed is refused                                                                    0.25s  
+  ✓ a second fee for the same visits is refused and ties go to the first                                         0.27s  
+
+   PASS  Tests\Feature\RadiologyTest
+  ✓ ordering with billing raises one invoice                                                                     0.30s  
+  ✓ an exam is billed once                                                                                       0.28s  
+  ✓ the report needs an impression and is stamped                                                                0.28s  
+  ✓ a reported exam cannot be cancelled                                                                          0.27s  
+  ✓ the worklist shows open orders urgent first                                                                  0.28s  
+  ✓ radiology can be ordered from the consultation                                                               0.26s  
+  ✓ screens render                                                                                               0.42s  
+
+   PASS  Tests\Feature\ReportTest
+  ✓ the report menu opens                                                                                        0.27s  
+  ✓ outstanding lab work lists only the unreported test                                                          0.29s  
+  ✓ a test waiting more than three days counts as overdue                                                        0.26s  
+  ✓ drug usage shows prescribed against dispensed                                                                0.26s  
+  ✓ drug usage respects the date range                                                                           0.24s  
+  ✓ debtors shows the remaining balance not the invoice total                                                    0.26s  
+  ✓ a settled invoice is not a debt                                                                              0.42s  
+  ✓ occupancy counts an open admission                                                                           0.26s  
+  ✓ occupancy reports average length of stay                                                                     0.24s  
+  ✓ a reversed date range is swapped rather than refused                                                         0.25s  
+
+   PASS  Tests\Feature\RoleGroupsTest
+  ✓ receptionist is a grantable role                                                                             0.24s  
+  ✓ a receptionist with patient view can open patients                                                           0.27s  
+  ✓ the user form offers only real roles                                                                         0.26s  
+
+   PASS  Tests\Feature\ServicePriceListTest
+  ✓ a service can be added with a price                                                                          0.27s  
+  ✓ a service can be added without a price                                                                       0.24s  
+  ✓ the price list refuses a duplicate service                                                                   0.23s  
+  ✓ a negative price is rejected                                                                                 0.24s  
+  ✓ a price can be corrected in place                                                                            0.25s  
+  ✓ an invoiced service is not deleted                                                                           0.23s  
+  ✓ an unused service is deleted                                                                                 0.23s  
+  ✓ raising the price later does not change an existing invoice                                                  0.26s  
+
+   PASS  Tests\Feature\StaffTest
+  ✓ every staff type accepts a name only record with data set "nurse"                                            0.26s  
+  ✓ every staff type accepts a name only record with data set "pharmacist"                                       0.22s  
+  ✓ every staff type accepts a name only record with data set "laboratorist"                                     0.23s  
+  ✓ every staff type accepts a name only record with data set "receptionist"                                     0.22s  
+  ✓ every staff type accepts a name only record with data set "accountant"                                       0.23s  
+  ✓ every staff type lists and edits with data set "nurse"                                                       0.34s  
+  ✓ every staff type lists and edits with data set "pharmacist"                                                  0.27s  
+  ✓ every staff type lists and edits with data set "laboratorist"                                                0.28s  
+  ✓ every staff type lists and edits with data set "receptionist"                                                0.26s  
+  ✓ every staff type lists and edits with data set "accountant"                                                  0.30s  
+  ✓ an unknown staff type is a 404 not a guessed table                                                           0.23s  
+  ✓ the name is required                                                                                         0.22s  
+  ✓ two staff of one type cannot share an email                                                                  0.25s  
+  ✓ the same email may appear under two different types                                                          0.22s  
+  ✓ nurse and staff permissions are separate                                                                     0.27s  
+  ✓ a department can be added and renamed                                                                        0.24s  
+  ✓ renaming a department carries its doctors with it                                                            0.23s  
+  ✓ a department with doctors is not deleted                                                                     0.21s  
+  ✓ an empty department is deleted                                                                               0.35s  
+  ✓ the list refuses a duplicate department                                                                      0.22s  
+  ✓ adopt picks up departments only used by doctors                                                              0.28s  
+  ✓ the doctor form offers the department list                                                                   0.39s  
+
+  Tests:    360 passed (1575 assertions)
+  Duration: 105.72s
+

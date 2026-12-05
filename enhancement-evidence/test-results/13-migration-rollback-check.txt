@@ -1,0 +1,33 @@
+Migration reversibility check on MariaDB 11.4 (scratch database icthospital_race with synthetic data)
+== migrate:rollback --step=6
+
+   INFO  Rolling back migrations.  
+
+  2026_11_28_150000_patient_deposit_ledger  ...  230.24ms DONE
+  2026_11_28_140000_pharmacy_batches_and_alerts  ...  40.78ms DONE
+  2026_11_28_130000_create_patient_feedback_table  ...  7.57ms DONE
+  2026_11_28_120000_create_appointment_notification_table  ...  5.69ms DONE
+  2026_11_28_110000_patient_self_booking  ...  87.20ms DONE
+  2026_11_28_100000_create_hospital_setting_table  ...  7.59ms DONE
+
+== migrate (re-apply)
+
+   INFO  Running migrations.  
+
+  2026_11_28_100000_create_hospital_setting_table  ...  43.84ms DONE
+  2026_11_28_110000_patient_self_booking  ...  257.23ms DONE
+  2026_11_28_120000_create_appointment_notification_table  ...  118.03ms DONE
+  2026_11_28_130000_create_patient_feedback_table  ...  165.81ms DONE
+  2026_11_28_140000_pharmacy_batches_and_alerts  ...  407.57ms DONE
+  2026_11_28_150000_patient_deposit_ledger  ...  913.46ms DONE
+
+== migrate:status (last 8)
+  2026_10_24_150000_radiology  ...  [1] Ran  
+  2026_10_24_160000_telemedicine_packages_branches  ...  [1] Ran  
+  2026_11_28_100000_create_hospital_setting_table  ...  [2] Ran  
+  2026_11_28_110000_patient_self_booking  ...  [2] Ran  
+  2026_11_28_120000_create_appointment_notification_table  ...  [2] Ran  
+  2026_11_28_130000_create_patient_feedback_table  ...  [2] Ran  
+  2026_11_28_140000_pharmacy_batches_and_alerts  ...  [2] Ran  
+  2026_11_28_150000_patient_deposit_ledger  ...  [2] Ran  
+

@@ -1,0 +1,2 @@
+PHP syntax check (php -l) of every PHP file under app/, config/, routes/, database/, tests/, bootstrap/ — 8.4.28
+Files checked: 399, files with errors: 0
