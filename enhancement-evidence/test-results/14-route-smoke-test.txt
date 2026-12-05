@@ -1,0 +1,150 @@
+collecting routes...
+routes found: 245
+authenticating as admin...
+login POST -> 302
+session confirmed (dashboard 200)
+
+================ SMOKE TEST ================
+  2xx OK           : 102
+  3xx redirect     : 5
+  4xx client error : 31
+  5xx SERVER ERROR : 0
+  skipped          : 107
+===========================================
+
+WORKING:
+  //
+  /accounting
+  /accounting/expence
+  /accounting/expencelist
+  /accounting/income
+  /accounting/incomelist
+  /accounting/report
+  /accounting/reportsum
+  /accounting/sectorlist
+  /accounting/sectors
+  /activity
+  /activity/cleared
+  /activity/export
+  /admissions
+  /admissions/create
+  /alerts
+  /analytics
+  /appointments
+  /appointments/create
+  /barcode
+  /beds
+  /beds/categories
+  /beds/create
+  /branches
+  /cash-close
+  /consultations
+  /dashboard
+  /day-book
+  /departments
+  /deposits
+  /deposits/create
+  /deposits/report
+  /doctor-share
+  /doctor-share/policies
+  /doctors
+  /doctors/create
+  /feedback
+  /feedback/export
+  /gateways
+  /history
+  /history/create
+  /hospital-branches
+  /ictcore
+  /ictcore/attendance
+  /ictcore/fees
+  /institute
+  /invoices
+  /invoices/create
+  /lab
+  /lab/catalogue
+  /lab/create
+  /management
+  /management/operations
+  /medicines
+  /medicines/categories
+  /medicines/create
+  /message
+  /no-permission
+  /notification_type
+  /notifications
+  /notifications/settings
+  /online-booking
+  /opd/history
+  /opd/queue
+  /opd/visit-fees
+  /patient-types
+  /patients
+  /patients/create
+  /permission
+  /pharmacy
+  /pharmacy/alerts
+  /pharmacy/create
+  /pharmacy/expiry
+  /pharmacy/movements
+  /portal
+  /portal/link
+  /portal/login
+  /portal/register
+  /prescriptions
+  /prescriptions/create
+  /pricing
+  /pricing/export
+  /radiology
+  /radiology/catalogue
+  /radiology/create
+  /reports
+  /reports/debtors
+  /reports/drug-usage
+  /reports/lab
+  /reports/occupancy
+  /schedule
+  /search
+  /services
+  /settings
+  /settlement
+  /smslog
+  /template/create
+  /template/list
+  /up
+  /users
+  /verification_code
+  /verify_code
+
+4xx (mostly POST-only or permission-gated):
+  405 /accounting/expencecreate
+  405 /accounting/expenceupdate
+  405 /accounting/incomecreate
+  405 /accounting/incomeupdate
+  405 /accounting/sectorcreate
+  405 /accounting/sectorupdate
+  405 /activity/clear-activity
+  405 /activity/destroy-activity
+  405 /activity/live-search
+  405 /activity/restore-log
+  405 /branch
+  405 /branch/switch
+  404 /cronjob/payment-reminder
+  405 /departments/adopt
+  405 /doctor-share/approve
+  405 /doctor-share/pay
+  405 /message/update
+  405 /notifications/run
+  405 /opd/walk-in
+  405 /permission/create
+  405 /pharmacy/alerts/scan
+  405 /pharmacy/alerts/settings
+  405 /portal/book
+  405 /pricing/adjust
+  405 /pricing/copy
+  405 /pricing/reset
+  405 /usercreate
+  405 /users/code_check
+  405 /users/login
+  405 /userupdate
+  405 /verified

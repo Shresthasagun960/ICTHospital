@@ -1,0 +1,97 @@
+
+  GET|HEAD   portal .............................................................. Portal\PortalBookingController@home
+  GET|HEAD   portal/appointments ......................................... Portal\PortalBookingController@appointments
+  GET|HEAD   portal/appointments/{reference} ..................................... Portal\PortalBookingController@show
+  POST       portal/appointments/{reference}/cancel ............................ Portal\PortalBookingController@cancel
+  GET|HEAD   portal/appointments/{reference}/feedback ......................... Portal\PortalFeedbackController@create
+  POST       portal/appointments/{reference}/feedback .......................... Portal\PortalFeedbackController@store
+  POST       portal/appointments/{reference}/reschedule .................... Portal\PortalBookingController@reschedule
+  POST       portal/book ......................................................... Portal\PortalBookingController@book
+  GET|HEAD   portal/doctors/{id} ............................................... Portal\PortalBookingController@doctor
+  GET|HEAD   portal/link ........................................................ Portal\PortalAuthController@showLink
+  POST       portal/link ............................................................ Portal\PortalAuthController@link
+  GET|HEAD   portal/login ...................................................... Portal\PortalAuthController@showLogin
+  POST       portal/login .......................................................... Portal\PortalAuthController@login
+  POST       portal/logout ........................................................ Portal\PortalAuthController@logout
+  GET|HEAD   portal/register ................................................ Portal\PortalAuthController@showRegister
+  POST       portal/register .................................................... Portal\PortalAuthController@register
+  GET|HEAD   portal/slots ....................................................... Portal\PortalBookingController@slots
+
+                                                                                                   Showing [17] routes
+
+
+  GET|HEAD   online-booking ............................................................ OnlineBookingController@index
+  POST       online-booking ............................................................. OnlineBookingController@save
+
+
+
+  GET|HEAD   notifications .............................................................. NotificationController@index
+  POST       notifications/run ............................................................ NotificationController@run
+  GET|HEAD   notifications/settings .................................................. NotificationController@settings
+  POST       notifications/settings .............................................. NotificationController@saveSettings
+  POST       notifications/{id}/retry ................................................... NotificationController@retry
+
+
+
+  GET|HEAD   feedback ....................................................................... FeedbackController@index
+  GET|HEAD   feedback/export ............................................................... FeedbackController@export
+  GET|HEAD   feedback/{id} ................................................................... FeedbackController@show
+  POST       feedback/{id}/review .......................................................... FeedbackController@review
+  GET|HEAD   portal/appointments/{reference}/feedback ......................... Portal\PortalFeedbackController@create
+  POST       portal/appointments/{reference}/feedback .......................... Portal\PortalFeedbackController@store
+
+
+
+  GET|HEAD   pharmacy/alerts ........................................................... PharmacyAlertController@index
+  POST       pharmacy/alerts/scan ....................................................... PharmacyAlertController@scan
+  POST       pharmacy/alerts/settings ............................................... PharmacyAlertController@settings
+  POST       pharmacy/alerts/{id}/acknowledge .................................... PharmacyAlertController@acknowledge
+
+
+
+  GET|HEAD       pharmacy/expiry ...................................................... MedicineBatchController@expiry
+
+
+
+  GET|HEAD       pharmacy/movements ................................................ MedicineBatchController@movements
+
+
+
+  POST       batches/{id}/adjust ...................................................... MedicineBatchController@adjust
+  GET|HEAD   medicines/{id}/batches .................................................... MedicineBatchController@index
+  POST       medicines/{id}/batches .................................................... MedicineBatchController@store
+
+
+
+  GET|HEAD   deposits ........................................................................ DepositController@index
+  POST       deposits ........................................................................ DepositController@store
+  GET|HEAD   deposits/create ................................................................ DepositController@create
+  GET|HEAD   deposits/report ................................................................ DepositController@report
+  GET|HEAD   deposits/{id} .................................................................... DepositController@show
+  GET|HEAD   deposits/{id}/receipt ......................................................... DepositController@receipt
+  POST       deposits/{id}/refund ........................................................... DepositController@refund
+  GET|HEAD   patients/{id}/deposits ...................................................... DepositController@statement
+
+
+
+  POST       invoices/{id}/apply-deposit ..................................................... DepositController@apply
+
+
+
+  GET|HEAD       management ........................................................... ManagementController@dashboard
+  GET|HEAD       management/operations ............................................... ManagementController@operations
+
+
+
+  GET|HEAD   alerts ...................................................................... ManagementController@alerts
+  GET|HEAD   pharmacy/alerts ........................................................... PharmacyAlertController@index
+  POST       pharmacy/alerts/scan ....................................................... PharmacyAlertController@scan
+  POST       pharmacy/alerts/settings ............................................... PharmacyAlertController@settings
+  POST       pharmacy/alerts/{id}/acknowledge .................................... PharmacyAlertController@acknowledge
+
+
+
+  GET|HEAD       analytics ................................................................. AnalyticsController@index
+  GET|HEAD       analytics/{report} ......................................................... AnalyticsController@show
+
+

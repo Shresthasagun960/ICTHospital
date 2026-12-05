@@ -1,0 +1,20 @@
+$ php artisan hospital:appointment-reminder --dry-run
+Channels: sms, email | Intervals (minutes): 120, 720, 1440
+SMS (ICTCore): SMS provider is not configured: add the ICTCore URL, user and password under ICTCore, Integration.
+Email: Email transport 'log' records messages without delivering them. Set MAIL_MAILER to smtp (or another real transport) to deliver.
+2 appointment(s) have a reminder due now.
+  #9 at 2026-11-28 15:00:00, 2-hour reminder
+  #10 at 2026-11-29 11:00:00, 24-hour reminder
+
+$ php artisan hospital:appointment-reminder
+Channels: sms, email | Intervals (minutes): 120, 720, 1440
+SMS (ICTCore): SMS provider is not configured: add the ICTCore URL, user and password under ICTCore, Integration.
+Email: Email transport 'log' records messages without delivering them. Set MAIL_MAILER to smtp (or another real transport) to deliver.
+Reminders: 2 appointment(s) due, 0 notification(s) created, 4 already handled earlier.
+Retries and pending deliveries attempted: 3.
+
+$ php artisan hospital:appointment-reminder   (second run: no duplicates)
+Channels: sms, email | Intervals (minutes): 120, 720, 1440
+SMS (ICTCore): SMS provider is not configured: add the ICTCore URL, user and password under ICTCore, Integration.
+Email: Email transport 'log' records messages without delivering them. Set MAIL_MAILER to smtp (or another real transport) to deliver.
+Reminders: 2 appointment(s) due, 0 notification(s) created, 4 already handled earlier.

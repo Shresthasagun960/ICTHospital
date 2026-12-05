@@ -1,0 +1,105 @@
+
+   PASS  Tests\Feature\Enhancements\AppointmentReminderTest
+  ✓ the due interval is the nearest one not yet passed                                                           3.36s  
+  ✓ the command sends once per interval and is safe to rerun                                                     0.26s  
+  ✓ the database refuses a duplicate notification row                                                            0.25s  
+  ✓ intervals are configurable                                                                                   0.25s  
+  ✓ switching reminders off queues nothing                                                                       0.29s  
+  ✓ cancelled appointments are not reminded and pending reminders are cancelled                                  0.27s  
+  ✓ a rescheduled appointment gets a reminder for its new time                                                   0.26s  
+  ✓ a stale reminder is not delivered after the appointment moves                                                0.25s  
+  ✓ failures are recorded and retried up to the limit                                                            0.31s  
+  ✓ sms without a configured provider is failed and never reported as sent                                       0.25s  
+  ✓ email on the log transport is recorded as logged only                                                        0.31s  
+  ✓ email on a real transport is sent                                                                            0.23s  
+  ✓ patients without contact details are skipped                                                                 0.29s  
+  ✓ confirmation is sent when staff book an appointment                                                          0.41s  
+  ✓ admins can configure reminders with validation                                                               0.37s  
+  ✓ notification history shows status and is permission gated                                                    0.28s  
+
+   PASS  Tests\Feature\Enhancements\ManagementDashboardTest
+  ✓ dashboard figures match the underlying records                                                               0.35s  
+  ✓ doctor utilisation uses the weekly schedule                                                                  0.28s  
+  ✓ date filters change the figures                                                                              0.32s  
+  ✓ branch filters narrow branch aware figures                                                                   0.38s  
+  ✓ dashboard operations and reports render                                                                      0.69s  
+  ✓ alert centre collects operational alerts                                                                     0.35s  
+  ✓ access is role based and alerts follow permissions                                                           0.45s  
+  ✓ new permissions are in the catalogue and granted to admin                                                    0.28s  
+
+   PASS  Tests\Feature\Enhancements\PatientDepositTest
+  ✓ recording a deposit creates a reference receipt and ledger entry                                             0.30s  
+  ✓ deposit input is validated                                                                                   0.25s  
+  ✓ balance adds up across multiple deposits                                                                     0.35s  
+  ✓ part of a deposit can be applied to an invoice                                                               0.27s  
+  ✓ a deposit can part pay an invoice and be fully used                                                          0.27s  
+  ✓ application spans deposits oldest first                                                                      0.30s  
+  ✓ cannot apply more than the deposit balance or the invoice balance                                            0.27s  
+  ✓ the same balance cannot be spent twice                                                                       0.28s  
+  ✓ another patients deposit is never used                                                                       0.27s  
+  ✓ refunds need the refund permission                                                                           0.28s  
+  ✓ refunds are limited to the unused amount and need a reason                                                   0.27s  
+  ✓ the ledger always reconciles with the deposit rows                                                           0.33s  
+  ✓ deposit settlements are not counted as drawer cash                                                           0.35s  
+  ✓ deposit screens and reports render and filter                                                                0.45s  
+
+   PASS  Tests\Feature\Enhancements\PatientFeedbackTest
+  ✓ a patient can rate a completed visit                                                                         0.29s  
+  ✓ ratings are validated on the server                                                                          0.28s  
+  ✓ feedback can only be given once per visit                                                                    0.26s  
+  ✓ incomplete and old visits are not eligible                                                                   0.31s  
+  ✓ a patient cannot rate someone elses visit                                                                    0.24s  
+  ✓ low ratings are flagged for attention                                                                        0.21s  
+  ✓ staff need permission to read feedback and can filter it                                                     0.47s  
+  ✓ moderation marks reviewed and can hide from averages                                                         0.29s  
+  ✓ feedback exports to csv                                                                                      0.23s  
+
+   PASS  Tests\Feature\Enhancements\PharmacyBatchAlertTest
+  ✓ a new medicine with stock gets an opening batch                                                              0.24s  
+  ✓ receiving a batch adds stock and records the movement                                                        0.43s  
+  ✓ dispensing takes the earliest expiring batch first                                                           0.26s  
+  ✓ expired stock is never dispensed                                                                             0.23s  
+  ✓ only in date units count towards a sale                                                                      0.29s  
+  ✓ reversing a sale returns units to the same batches                                                           0.27s  
+  ✓ low stock alerts are raised and resolved automatically                                                       0.28s  
+  ✓ expiry alerts follow the warning period and are not duplicated                                               0.27s  
+  ✓ acknowledged alerts stay acknowledged until the condition clears                                             0.30s  
+  ✓ writing off an expired batch records wastage and clears the alert                                            0.24s  
+  ✓ adjustments cannot make stock negative or write off upwards                                                  0.27s  
+  ✓ stock adjustment requires its own permission                                                                 0.28s  
+  ✓ editing a medicine cannot overwrite batch tracked stock                                                      0.26s  
+  ✓ pharmacy screens render with live data                                                                       0.39s  
+
+   PASS  Tests\Feature\Enhancements\SelfBookingTest
+  ✓ a new patient can register and gets a hospital record                                                        0.26s  
+  ✓ registration validates input and rejects bots                                                                0.28s  
+  ✓ an existing patient can link only with matching details                                                      0.25s  
+  ✓ patient login and logout                                                                                     0.49s  
+  ✓ the portal lists only bookable doctors without private contact details                                       0.88s  
+  ✓ only genuinely free slots are offered                                                                        0.26s  
+  ✓ minimum notice hides slots that start too soon                                                               0.24s  
+  ✓ a patient can book an available slot and gets a reference                                                    0.31s  
+  ✓ booking requires a signed in patient                                                                         0.25s  
+  ✓ staff session does not grant portal access                                                                   0.23s  
+  ✓ invalid and unavailable slots are refused                                                                    0.29s  
+  ✓ a slot taken by another patient cannot be double booked                                                      0.30s  
+  ✓ back to back requests for the same slot yield one booking                                                    0.27s  
+  ✓ duplicate bookings by the same patient are prevented                                                         0.41s  
+  ✓ the limit on upcoming bookings is enforced                                                                   0.34s  
+  ✓ switching online booking off blocks new bookings                                                             0.24s  
+  ✓ a patient cannot see or change another patients appointment                                                  0.39s  
+  ✓ cancellation follows the policy and frees the slot                                                           0.32s  
+  ✓ cancellation is refused inside the cut off                                                                   0.26s  
+  ✓ rescheduling moves the booking and is limited                                                                0.36s  
+  ✓ rescheduling to an occupied slot is refused                                                                  0.33s  
+  ✓ patients see upcoming and previous appointments                                                              0.35s  
+  ✓ online bookings are visible to staff with a source filter                                                    0.32s  
+
+   PASS  Tests\Unit\DateRangeTest
+  ✓ presets cover today week month and last thirty days                                                          0.03s  
+  ✓ custom ranges are parsed ordered and capped
+  ✓ csv cells that look like formulas are neutralised
+
+  Tests:    87 passed (644 assertions)
+  Duration: 29.76s
+
